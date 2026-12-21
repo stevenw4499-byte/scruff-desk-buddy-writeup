@@ -9,10 +9,15 @@ This repo is the build write-up. It has pictures, what he does, and the plan for
 hardware side. The app's code isn't published here.
 
 **Where he is today:** Scruff hasn't run on real hardware yet. So far he only runs in an
-emulator set up like the Lenovo Smart Clock 2, and every picture here comes from that
-emulator. Putting him on real devices is the next step.
+Android emulator on my PC. Putting him on real devices is the next step.
 
-![Scruff at his desk](images/office.png)
+**About the pictures:** every picture here is a frame from that emulator, cropped into a
+480x480 circle to preview how he might look on the round CrowPanel 2.1" display. None of
+them are photos of real hardware.
+
+![Scruff at his desk (emulator frame, round crop)](images/office.png)
+
+*Emulator frames in a round crop, previewing the 2.1" round panel. Not real hardware.*
 
 ## What he does
 
@@ -45,7 +50,9 @@ emulator. Putting him on real devices is the next step.
 | ![Kitchen](images/kitchen.png) | ![Game show](images/game_show.png) |
 | ![Taking a photo](images/photo.png) | ![Heading off behind the blinds](images/blinds.png) |
 
-![Scruff grabbing an energy drink](images/energy_drink.gif)
+![Scruff grabbing an energy drink (emulator clip, round crop)](images/energy_drink.gif)
+
+*Emulator clip in a round crop. Not real hardware.*
 
 ## Hardware plan (not built yet)
 
