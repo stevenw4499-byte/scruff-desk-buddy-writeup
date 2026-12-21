@@ -23,7 +23,7 @@ emulator. Putting him on real devices is the next step.
   night follow sunrise and sunset. Ask about the weather and he walks over, looks out, and
   tells you.
 - **Voice.** Say "Hey Scruff" or "Yo Scruff", then ask for anything. Speech recognition runs
-  offline, on the device. He answers out loud with a recorded voice.
+  offline, with nothing sent online. He answers out loud with a recorded voice.
 - **Trivia game show.** Scruff puts on a bow tie, grabs a mic, and hosts. It has its own
   original theme music, a drumroll before each answer, and confetti at the end.
 - **Workouts.** Push-ups, sit-ups, pull-ups on a bar he drags in, and curls with
@@ -73,6 +73,6 @@ Elecrow is welcome to reuse the photos and clips from this write-up.
 
 ## Privacy
 
-- Scruff's moods and lines run on the device. Speech recognition is offline.
+- Scruff's moods and lines run locally in the app. Speech recognition is offline.
 - The optional PC helper only ever looks at local info (which app is active, and idle time).
 - Nothing from my screen goes to any online service unless I ask him.
